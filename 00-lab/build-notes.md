@@ -18,4 +18,4 @@ Isolated security lab on VMware ESXi for vulnerability assessment and AI securit
 | win11-01 | Windows 11 Enterprise | Domain workstation | 10.10.10.20 |
 
 ## Lessons learned
-- 
+Lab completely setup. Issues encountered had to do with a wrong port number 8000 instead of 8080 and that was fixed. 
